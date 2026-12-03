@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mole Patrol</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Nunito:wght@700;900&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h1 class="bw">Mole Patrol</h1>
+<p class="tag">Whack the moles. Spare the bunnies!</p>
+
+<details class="set w"><summary class="bw">⚙️ Settings <span class="hint">theme, sound</span></summary>
+<div class="bar"><button class="pill" id="themeBtn">🌙 Dark</button><button class="pill" id="soundBtn">🔊 Sound on</button></div>
+</details>
+
+<div class="label bw">🎮 Pick your speed</div>
+<div class="seg w" role="group" aria-label="Speed">
+  <button data-l="easy" aria-pressed="false">🐢 Easy<small>slow moles</small></button>
+  <button data-l="normal" aria-pressed="true">🐇 Normal<small>quick moles</small></button>
+  <button data-l="fast" aria-pressed="false">⚡ Frantic<small>blink and miss</small></button>
+</div>
+
+<div class="label bw">📖 Who’s who</div>
+<div class="legend w" role="list">
+  <div class="lg" role="listitem"><span class="ic" data-a="mole"></span><span class="nm">Mole<small>Whack it!</small></span><span class="pt good">+1</span></div>
+  <div class="lg" role="listitem"><span class="ic" data-a="gold"></span><span class="nm">Golden mole<small>Rare and sparkly. Grab it!</small></span><span class="pt good">+5</span></div>
+  <div class="lg" role="listitem"><span class="ic" data-a="bunny"></span><span class="nm">Friendly bunny<small>Don’t whack it!</small></span><span class="pt bad">−3</span></div>
+</div>
+<p class="note w">Combos: 5 in a row = ×2 points, 10 in a row = ×3. A mole that escapes breaks your streak.</p>
+
+<div class="hud w">
+  <div><b id="sc">0</b>Score</div>
+  <div><b id="tl">30</b>Seconds</div>
+  <div><b id="bs">0</b>Best</div>
+</div>
+<div class="tb w"><div id="fill"></div></div>
+<div id="combo" class="bw w" aria-live="polite"></div>
+
+<div class="field w" id="field" role="group" aria-label="Mole holes"></div>
+<div id="msg" class="w" aria-live="polite">Tap the moles, spare the bunnies! Keys 1 to 9 work too.</div>
+
+<div id="res" class="w"><div class="big" id="rb"></div><div class="bw" id="rt"></div><p id="rp"></p></div>
+<button class="go" id="start">Start!</button>
+
+<script src="script.js"></script>
+</body>
+</html>
